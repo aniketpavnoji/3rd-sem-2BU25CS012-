@@ -1,0 +1,11 @@
+﻿# 3rd-sem-2BU25CS012-
+
+Git lab experiments:
+
+- `your_project01/` (`exp01`)
+- `exp1_project01/`
+- `exp2/`
+- `exp03_stashing/` (`exp03`)
+- `exp10_filter_history/`
+- `merge-exp/`
+- `your_project_directory/`
