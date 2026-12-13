@@ -6,6 +6,7 @@ Git lab experiments:
 - `exp1_project01/`
 - `exp2/`
 - `exp03_stashing/` (`exp03`)
+- `exp4_cloning1/` (`exp4`)
 - `exp10_filter_history/`
 - `merge-exp/`
 - `your_project_directory/`
