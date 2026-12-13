@@ -11,6 +11,7 @@ Git lab experiments:
 - `merge-exp6/` (`exp6`)
 - `exp7_git_tags/` (`exp7`)
 - `exp8_cherry_pick/` (`exp8`)
+- `exp9_view_commit2/` (`exp9`)
 - `exp10_filter_history/`
 - `merge-exp/`
 - `your_project_directory/`
