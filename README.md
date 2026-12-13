@@ -10,6 +10,7 @@ Git lab experiments:
 - `exp5_fetch_rebase/` (`exp5`)
 - `merge-exp6/` (`exp6`)
 - `exp7_git_tags/` (`exp7`)
+- `exp8_cherry_pick/` (`exp8`)
 - `exp10_filter_history/`
 - `merge-exp/`
 - `your_project_directory/`
