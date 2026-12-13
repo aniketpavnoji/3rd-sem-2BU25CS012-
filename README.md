@@ -7,6 +7,7 @@ Git lab experiments:
 - `exp2/`
 - `exp03_stashing/` (`exp03`)
 - `exp4_cloning1/` (`exp4`)
+- `exp5_fetch_rebase/` (`exp5`)
 - `exp10_filter_history/`
 - `merge-exp/`
 - `your_project_directory/`
