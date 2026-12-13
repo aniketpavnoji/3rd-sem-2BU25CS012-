@@ -9,6 +9,7 @@ Git lab experiments:
 - `exp4_cloning1/` (`exp4`)
 - `exp5_fetch_rebase/` (`exp5`)
 - `merge-exp6/` (`exp6`)
+- `exp7_git_tags/` (`exp7`)
 - `exp10_filter_history/`
 - `merge-exp/`
 - `your_project_directory/`
