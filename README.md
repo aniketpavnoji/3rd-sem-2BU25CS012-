@@ -14,5 +14,6 @@ Git lab experiments:
 - `exp9_view_commit2/` (`exp9`)
 - `exp10_filter_history/` & `exp10_filter_history1` (`exp10`)
 - `exp11_last_commits1/` (`exp11`)
+- `exp12_revert_commit/` (`exp12`)
 - `merge-exp/`
 - `your_project_directory/`
